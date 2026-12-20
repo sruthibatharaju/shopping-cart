@@ -1,0 +1,130 @@
+ body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #2196F3;
+}
+.category-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px;
+}
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.product {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
+.product img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+button {
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0875c9;
+}
+.cart-link {
+    display: inline-block;
+    background: #087bea;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.cart-page {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.cart-page h2 {
+    text-align: center;
+    margin: 20px 0;
+    color: #087bea;
+}
+
+.cart-item {
+    background: #f4f7fc;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.cart-item button {
+    background: red;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+#address-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#address-form input,
+#address-form textarea {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+#address-form textarea {
+    min-height: 90px;
+}
+
+#buy-button {
+    background: #087bea;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#order-message {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .cart-page {
+        margin: 15px;
+        padding: 15px;
+    }
+}

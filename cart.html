@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Shopping Store</h1>
+        <a href="index.html">← Continue Shopping</a>
+    </header>
+
+    <section class="cart-page">
+
+        <h2>My Shopping Cart 🛒</h2>
+
+        <div id="cart-items"></div>
+
+        <h2>
+            Total Amount: ₹<span id="total-price">0</span>
+        </h2>
+
+        <h2>Delivery Address</h2>
+
+        <form id="address-form">
+
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Enter Your Name"
+                required
+            >
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Phone Number"
+                pattern="[0-9]{10}"
+                required
+            >
+
+            <textarea
+                id="address"
+                placeholder="House No, Street, Area"
+                required
+            ></textarea>
+
+            <input
+                type="text"
+                id="city"
+                placeholder="City"
+                required
+            >
+
+            <input
+                type="text"
+                id="pincode"
+                placeholder="PIN Code"
+                pattern="[0-9]{6}"
+                required
+            >
+
+            <h3>Payment Method</h3>
+
+            <label>
+                <input type="radio"
+                    name="payment"
+                    value="Cash on Delivery"
+                    checked>
+                Cash on Delivery (Demo)
+            </label>
+
+            <button type="submit" id="buy-button">
+                Buy Now
+            </button>
+
+        </form>
+
+        <p id="order-message"></p>
+
+    </section>
+
+    <script src="cart.js"></script>
+
+</body>
+</html>

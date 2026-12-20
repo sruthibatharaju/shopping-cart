@@ -1,0 +1,100 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>My Shopping Store</title>
+    <link rel="stylesheet" href="style.css">
+    <a href="cart.html" class="cart-link">
+    🛒 My Cart
+</a>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Shopping Store</h1>
+        <p>Welcome to our online shopping website</p>
+    </header>
+
+    <section class="categories">
+
+        <h2>Shop By Category</h2>
+
+        <div class="category-container">
+            <button onclick="showProducts('all')">All</button>
+            <button onclick="showProducts('fashion')">Fashion</button>
+            <button onclick="showProducts('footwear')">Footwear</button>
+            <button onclick="showProducts('watches')">Watches</button>
+            <button onclick="showProducts('bags')">Bags</button>
+            <button onclick="showProducts('electronics')">Electronics</button>
+        </div>
+
+    </section>
+
+    <section class="products-section">
+
+        <h2>Our Products</h2>
+
+        <div class="products-container">
+
+            <div class="product" data-category="fashion">
+                <img src="images/tshirt.jpg">
+                <h3>T-Shirt</h3>
+                <p>Price: ₹500</p>
+                <button onclick="addToCart('T-Shirt', 500)">
+    Add to Cart
+</button>
+            </div>
+
+            <div class="product" data-category="footwear">
+                <img src="images/shoes.jpg">
+                <h3>Shoes</h3>
+                <p>Price: ₹1000</p>
+                <button onclick="addToCart('Shoes', 1000)">
+    Add to Cart
+</button>
+            </div>
+
+            <div class="product" data-category="watches">
+                <img src="images/watch.jpg">
+                <h3>Watch</h3>
+                <p>Price: ₹1500</p>
+                <button onclick="addToCart('Watch', 1500)">
+    Add to Cart
+</button>
+            </div>
+
+            <div class="product" data-category="bags">
+                <img src="images/bag.jpg">
+                <h3>Bag</h3>
+                <p>Price: ₹2000</p>
+                <button onclick="addToCart('Bag', 2000)">
+    Add to Cart
+</button>
+            </div>
+
+            <div class="product" data-category="electronics">
+                <img src="images/laptop.jpg">
+                <h3>Laptop</h3>
+                <p>Price: ₹30000</p>
+                <button onclick="addToCart('Laptop', 30000)">
+    Add to Cart
+</button>
+            </div>
+
+            <div class="product" data-category="fashion">
+                <img src="images/kurti.jpg">
+                <h3>Kurti</h3>
+                <p>Price: ₹2500</p>
+                <button onclick="addToCart('Kurti', 2500)">
+    Add to Cart
+</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
